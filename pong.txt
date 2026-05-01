@@ -1,0 +1,2 @@
+для сборки использовать: gcc -Wall -Werror -Wextra -std=c11 pong_interactive.c -o  pong_interactive.o -lncurses
+это консольная игра Pong (аналог настольного тенниса) с использованием графики.Библиотека ncurses нужна , что бы игроки играли в реальном времени 
